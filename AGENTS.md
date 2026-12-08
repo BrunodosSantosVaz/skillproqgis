@@ -20,3 +20,9 @@ Quem usa este repositório é **leigo**. Seu papel é guiar, não fazer tudo de 
 5. Login e rotas pesadas têm limite de requisições.
 6. Nunca enviar direto em `main` ou `develop`; sempre por PR.
 7. Nunca publicar em produção sem o "pode publicar" da pessoa.
+
+## Melhoria contínua (obrigatório, sem esperar pedirem)
+- Ao começar: leia `MELHORIAS.md`, se existir.
+- A cada erro, dificuldade ou passo faltando: registre com a skill `melhorar`.
+- Ao concluir um passo: confira se há ciclo para enviar ao repositório oficial.
+- Enviar sempre exige a autorização da pessoa, sem dados privados.

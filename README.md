@@ -66,6 +66,10 @@ flowchart LR
   DV -- PR --> M[main] -- automático --> PR[Produção]
 ```
 
+## 🔁 O guia melhora com o uso
+
+A IA anota erros e dificuldades em `MELHORIAS.md` (fica no seu computador). De ciclos em ciclos, ela mostra o que aprendeu e, **se você autorizar**, envia um PR para este repositório. Veja [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## 🛡️ Regras que não se quebram
 
 - O navegador nunca acessa o banco nem o QGIS Server direto.
